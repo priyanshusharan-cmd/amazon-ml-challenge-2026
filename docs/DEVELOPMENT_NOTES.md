@@ -31,8 +31,8 @@ baseline ~0.97x; the sibling-feature run (E10) scored **0.933** and was withdraw
 | `utils/validate_submission.py` | official format validator |
 | `entity_resolution_solution/` | earlier prototype, kept for history (superseded, see below) |
 | `PROBLEM_STATEMENT.md` | challenge statement (was the old root README) |
-| `student_resource/dataset/` | organizer-provided train/test TSV files (tracked with Git LFS on the submission branch) |
-| `cache/`, `output/` | intermediate caches and submission files; the two final TSV outputs are tracked with Git LFS on the submission branch |
+| `student_resource/dataset/` | organizer-provided train/test TSV files (tracked with Git LFS in this repository) |
+| `cache/`, `output/` | intermediate caches and submission files; the two final TSV outputs are tracked with Git LFS in this repository |
 
 ---
 

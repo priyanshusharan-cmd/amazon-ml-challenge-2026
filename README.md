@@ -24,13 +24,14 @@ as much as recall. Full task: [`PROBLEM_STATEMENT.md`](PROBLEM_STATEMENT.md).
 ## Version history
 
 Each submission is a [GitHub release](https://github.com/priyanshusharan-cmd/amazon-ml-challenge-2026/releases)
-with a tag and full notes. The original working branches are kept as they were.
+with a tag and full notes. `main` holds the final solution and the complete history of every version;
+the exact code of each earlier submission is in its tag.
 
 | release | dates (2026) | approach | local macro F0.5 | public LB F0.5 |
 |---|---|---|---|---|
-| [**v1.0.0**](https://github.com/priyanshusharan-cmd/amazon-ml-challenge-2026/releases/tag/v1.0.0) · `version1` | Sep 25–27 | Kaggle pipeline: multi-layer blocking (inverted index, numeric anchors, char 3-gram TF-IDF) + rapidfuzz features + LightGBM | — | not recorded |
-| [**v2.0.0**](https://github.com/priyanshusharan-cmd/amazon-ml-challenge-2026/releases/tag/v2.0.0) · `version2` | Sep 27–28 | Rewrite: multilingual-E5 embedding retrieval on GPU + SQLite feature store + LightGBM | 0.895 | not recorded |
-| [**v3.0.0**](https://github.com/priyanshusharan-cmd/amazon-ml-challenge-2026/releases/tag/v3.0.0) · `submission` 🏁 | Sep 28 – Oct 2 | **Final:** Indic transliteration + per-country TF-IDF retrieval + direct-evidence LightGBM with a per-record second stage | **0.983** | **0.970441** |
+| [**v1.0.0**](https://github.com/priyanshusharan-cmd/amazon-ml-challenge-2026/releases/tag/v1.0.0) | Sep 25–27 | Kaggle pipeline: multi-layer blocking (inverted index, numeric anchors, char 3-gram TF-IDF) + rapidfuzz features + LightGBM | — | not recorded |
+| [**v2.0.0**](https://github.com/priyanshusharan-cmd/amazon-ml-challenge-2026/releases/tag/v2.0.0) | Sep 27–28 | Rewrite: multilingual-E5 embedding retrieval on GPU + SQLite feature store + LightGBM | 0.895 | not recorded |
+| [**v3.0.0**](https://github.com/priyanshusharan-cmd/amazon-ml-challenge-2026/releases/tag/v3.0.0) 🏁 | Sep 28 – Oct 2 | **Final:** Indic transliteration + per-country TF-IDF retrieval + direct-evidence LightGBM with a per-record second stage | **0.983** | **0.970441** |
 
 Leaderboard timeline: first recorded score **0.870761** (Sep 27) → a sibling-feature experiment (E10) scored
 **0.933** and was withdrawn → final **0.970441**.
