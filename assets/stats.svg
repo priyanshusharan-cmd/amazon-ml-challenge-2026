@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="168" viewBox="0 0 1200 168" role="img" aria-label="Public leaderboard F0.5 0.970441. Final rank 1833. Candidate recall 98.7 percent. Sealed confirmation F0.5 0.98321.">
+  <defs>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#111a2e"/>
+      <stop offset="1" stop-color="#0b1120"/>
+    </linearGradient>
+    <linearGradient id="amber" x1="0" x2="1"><stop offset="0" stop-color="#ffb547"/><stop offset="1" stop-color="#ff6fa8"/></linearGradient>
+    <linearGradient id="teal" x1="0" x2="1"><stop offset="0" stop-color="#2dd4bf"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
+    <linearGradient id="violet" x1="0" x2="1"><stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
+    <linearGradient id="sky" x1="0" x2="1"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#818cf8"/></linearGradient>
+    <linearGradient id="shine" x1="0" x2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#fff" stop-opacity=".09"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="c1"><rect x="0" y="4" width="282" height="160" rx="18"/></clipPath>
+  </defs>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .card { animation: up .8s cubic-bezier(.2,.8,.2,1) backwards; }
+    @keyframes up { from { opacity: 0; transform: translateY(16px); } }
+    .bar { transform-box: fill-box; transform-origin: left center; animation: grow 1.6s cubic-bezier(.2,.8,.2,1) backwards; }
+    @keyframes grow { from { transform: scaleX(0); } }
+    .sweep { animation: sweep 5s ease-in-out infinite; }
+    @keyframes sweep { 0% { transform: translateX(-300px); } 60%, 100% { transform: translateX(320px); } }
+    .dot { animation: blink 2s ease-in-out infinite; }
+    @keyframes blink { 50% { opacity: .25; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+
+  <!-- card 1 -->
+  <g class="card" style="animation-delay:.05s">
+    <rect x="0.5" y="4.5" width="281" height="159" rx="18" fill="url(#card)" stroke="#ffb547" stroke-opacity=".35"/>
+    <g clip-path="url(#c1)"><rect class="sweep" x="0" y="4" width="120" height="160" fill="url(#shine)"/></g>
+    <circle class="dot" cx="28" cy="36" r="4" fill="#ffb547"/>
+    <text x="42" y="41" fill="#94a3b8" font-size="13" font-weight="600" letter-spacing="1.5">PUBLIC LEADERBOARD</text>
+    <text class="mono" x="24" y="96" fill="url(#amber)" font-size="40" font-weight="800">0.970441</text>
+    <text x="24" y="122" fill="#cbd5e1" font-size="14">macro F0.5 · final submission</text>
+    <rect x="24" y="140" width="234" height="6" rx="3" fill="#1e293b"/>
+    <rect class="bar" x="24" y="140" width="227" height="6" rx="3" fill="url(#amber)" style="animation-delay:.4s"/>
+  </g>
+
+  <!-- card 2 -->
+  <g class="card" style="animation-delay:.18s" transform="translate(306 0)">
+    <rect x="0.5" y="4.5" width="281" height="159" rx="18" fill="url(#card)" stroke="#2dd4bf" stroke-opacity=".35"/>
+    <circle class="dot" cx="28" cy="36" r="4" fill="#2dd4bf" style="animation-delay:.5s"/>
+    <text x="42" y="41" fill="#94a3b8" font-size="13" font-weight="600" letter-spacing="1.5">FINAL RANK</text>
+    <text class="mono" x="24" y="96" fill="url(#teal)" font-size="40" font-weight="800">#1833</text>
+    <text x="24" y="122" fill="#cbd5e1" font-size="14">climbed 1,751 places</text>
+    <path d="M24 146 L70 140 L116 143 L162 128 L208 118 L258 104" fill="none" stroke="url(#teal)" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="260" stroke-dashoffset="0">
+      <animate attributeName="stroke-dashoffset" from="260" to="0" dur="1.8s" begin=".4s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1"/>
+    </path>
+    <circle cx="258" cy="104" r="4" fill="#2dd4bf"/>
+  </g>
+
+  <!-- card 3 -->
+  <g class="card" style="animation-delay:.31s" transform="translate(612 0)">
+    <rect x="0.5" y="4.5" width="281" height="159" rx="18" fill="url(#card)" stroke="#a78bfa" stroke-opacity=".35"/>
+    <circle class="dot" cx="28" cy="36" r="4" fill="#a78bfa" style="animation-delay:1s"/>
+    <text x="42" y="41" fill="#94a3b8" font-size="13" font-weight="600" letter-spacing="1.5">CANDIDATE RECALL</text>
+    <text class="mono" x="24" y="96" fill="url(#violet)" font-size="40" font-weight="800">98.7%</text>
+    <text x="24" y="122" fill="#cbd5e1" font-size="14">true links kept in the top-10</text>
+    <rect x="24" y="140" width="234" height="6" rx="3" fill="#1e293b"/>
+    <rect class="bar" x="24" y="140" width="231" height="6" rx="3" fill="url(#violet)" style="animation-delay:.6s"/>
+  </g>
+
+  <!-- card 4 -->
+  <g class="card" style="animation-delay:.44s" transform="translate(918 0)">
+    <rect x="0.5" y="4.5" width="281" height="159" rx="18" fill="url(#card)" stroke="#38bdf8" stroke-opacity=".35"/>
+    <circle class="dot" cx="28" cy="36" r="4" fill="#38bdf8" style="animation-delay:1.5s"/>
+    <text x="42" y="41" fill="#94a3b8" font-size="13" font-weight="600" letter-spacing="1.5">LOCAL CONFIRMATION</text>
+    <text class="mono" x="24" y="96" fill="url(#sky)" font-size="40" font-weight="800">0.98321</text>
+    <text x="24" y="122" fill="#cbd5e1" font-size="14">sealed fold · opened once</text>
+    <rect x="24" y="140" width="234" height="6" rx="3" fill="#1e293b"/>
+    <rect class="bar" x="24" y="140" width="230" height="6" rx="3" fill="url(#sky)" style="animation-delay:.8s"/>
+  </g>
+</svg>
