@@ -19,7 +19,7 @@
 
 <br/><br/>
 
-**[The problem](#-the-problem)** · **[Results](#-results)** · **[How it works](#%EF%B8%8F-how-it-works)** · **[Versions](#-versions)** · **[Quick start](#-quick-start)** · **[Team](#-team)**
+**[The problem](#-the-problem)** · **[Results](#-results)** · **[How it works](#%EF%B8%8F-how-it-works)** · **[Versions](#-versions)** · **[Quick start](#-quick-start)** · **[User manual](docs/USER_MANUAL.md)** · **[Team](#-team)**
 
 </div>
 
@@ -165,6 +165,15 @@ A full run takes about 4–5 hours, and every stage caches its output and resume
 | `assets/` | README graphics |
 
 </details>
+
+## 📚 Documentation
+
+| | |
+|---|---|
+| [**User manual**](docs/USER_MANUAL.md) | Run the pipeline from raw files to a submission |
+| [**Methodology**](Documentation_template.md) | How the final model was built and tested |
+| [**Pipeline README**](business_entity_resolution/README.md) | Every script and file |
+| [**Development notes**](docs/DEVELOPMENT_NOTES.md) | Notes written during the challenge |
 
 ## 👥 Team
 
